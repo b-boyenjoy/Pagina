@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180">
+  <!-- Apple Touch Icon for iOS home screen -->
+  <rect width="180" height="180" rx="36" fill="#1e293b"/>
+  <g fill="none" stroke="#f8fafc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left page -->
+    <path d="M39 45c14-5.5 28-8.5 51-5.5v101c-23-2.5-37 0-51 8.5V45z"/>
+    <!-- Right page -->
+    <path d="M141 45c-14-5.5-28-8.5-51-5.5v101c23-2.5 37 0 51 8.5V45z"/>
+    <!-- Page lines left -->
+    <path d="M56 62h22M56 78h22M56 94h17" stroke-width="3.5"/>
+    <!-- Page lines right -->
+    <path d="M102 62h22M102 78h22M102 94h17" stroke-width="3.5"/>
+  </g>
+</svg>

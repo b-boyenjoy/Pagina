@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Pagina PWA icon 512x512 - an open book symbol -->
+  <rect width="512" height="512" rx="96" fill="#1e293b"/>
+  <g fill="none" stroke="#f8fafc" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left page -->
+    <path d="M112 128c40-16 80-24 144-16v288c-64-8-104 0-144 24V128z"/>
+    <!-- Right page -->
+    <path d="M400 128c-40-16-80-24-144-16v288c64-8 104 0 144 24V128z"/>
+    <!-- Page lines left -->
+    <path d="M160 176h64M160 224h64M160 272h48" stroke-width="10"/>
+    <!-- Page lines right -->
+    <path d="M288 176h64M288 224h64M288 272h48" stroke-width="10"/>
+  </g>
+</svg>

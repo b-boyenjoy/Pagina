@@ -1,0 +1,40 @@
+# Netlify deployment configuration for Pagina PWA
+
+[build]
+  # Build command to run
+  command = "npm run build"
+  
+  # Directory with build output (Vite default)
+  publish = "dist"
+
+# Redirect all routes to index.html for SPA routing
+# This is necessary for React Router to work correctly
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Custom headers for PWA and security
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # Allow service worker to control all pages
+    Service-Worker-Allowed = "/"
+    
+    # Security headers
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Cache static assets for better performance
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Cache PWA manifest
+[[headers]]
+  for = "/manifest.webmanifest"
+  [headers.values]
+    Content-Type = "application/manifest+json"
+    Cache-Control = "public, max-age=86400"

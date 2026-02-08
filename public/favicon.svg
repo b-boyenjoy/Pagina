@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Pagina app icon - an open book symbol -->
+  <rect width="32" height="32" rx="6" fill="#1e293b"/>
+  <g fill="none" stroke="#f8fafc" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left page -->
+    <path d="M7 8c2.5-1 5-1.5 9-1v18c-4 0-6.5.5-9 1.5V8z"/>
+    <!-- Right page -->
+    <path d="M25 8c-2.5-1-5-1.5-9-1v18c4 0 6.5.5 9 1.5V8z"/>
+    <!-- Page lines left -->
+    <path d="M10 11h4M10 14h4M10 17h3" stroke-width="1"/>
+    <!-- Page lines right -->
+    <path d="M18 11h4M18 14h4M18 17h3" stroke-width="1"/>
+  </g>
+</svg>
